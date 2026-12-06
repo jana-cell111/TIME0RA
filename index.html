@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<!-- إعدادات الصفحة الأساسية: الترميز، العرض على الموبايل، العنوان، الخطوط، وملفات التصميم -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TIMEORA | ساعات</title>
@@ -10,6 +11,7 @@
 </head>
 <body>
 
+<!-- شريط الموقع العلوي: روابط الأقسام وأزرار اللغة والثيم والسلة -->
 <header>
   <div class="wrap">
     <a href="#home" class="logo">TIMEORA</a>
@@ -19,6 +21,7 @@
 </header>
 
 <main>
+  <!-- الواجهة الرئيسية: عنوان المتجر وصورة الساعة وزر التسوق -->
   <div class="hero" id="home">
     <div class="wrap">
       <div>
@@ -30,10 +33,12 @@
     </div>
   </div>
 
+  <!-- أقسام المنتجات؛ JavaScript يضيف بطاقات الأقسام هنا -->
   <section>
     <div class="wrap"><h2>الأقسام</h2><div class="cats" id="cats"></div></div>
   </section>
 
+  <!-- كتالوج الساعات: فلاتر الأقسام، البحث، السعر، الترتيب، والمنتجات -->
   <section id="shop">
     <div class="wrap">
       <h2>تشكيلة الساعات</h2>
@@ -46,12 +51,17 @@
       </div>
       <div class="tools">
         <input id="search" type="search" placeholder="دور على ساعة..." aria-label="بحث">
+        <input id="minPrice" type="number" min="0" placeholder="أقل سعر" aria-label="أقل سعر">
+        <input id="maxPrice" type="number" min="0" placeholder="أعلى سعر" aria-label="أعلى سعر">
         <select id="sort" aria-label="ترتيب"><option value="">الترتيب الافتراضي</option><option value="low">السعر: من الأقل</option><option value="high">السعر: من الأعلى</option></select>
+        <button class="ghost" id="clearFilters" type="button">مسح الفلاتر</button>
       </div>
+      <p class="results-count" id="resultsCount" aria-live="polite"></p>
       <div class="grid" id="grid"></div>
     </div>
   </section>
 
+  <!-- مميزات المتجر -->
   <section id="about">
     <div class="wrap features">
       <div><h3>تصميم أنيق</h3><p>موديلات متنوعة تليق على كل ستايل.</p></div>
@@ -60,6 +70,7 @@
     </div>
   </section>
 
+  <!-- الأسئلة الشائعة وإجاباتها -->
   <section id="faq">
     <div class="wrap">
       <h2>أسئلة شائعة</h2>
@@ -69,6 +80,7 @@
     </div>
   </section>
 
+  <!-- نموذج التواصل الذي يرسل الرسالة عبر واتساب -->
   <section id="contact">
     <div class="wrap">
       <h2>تواصل معنا</h2>
@@ -81,8 +93,10 @@
   </section>
 </main>
 
+<!-- تذييل الموقع وسنة حقوق النشر التي يحددها JavaScript -->
 <footer>© <span id="year"></span> TIMEORA — كل الحقوق محفوظة</footer>
 
+<!-- نافذة السلة: المنتجات والكميات والبيانات اللازمة لإرسال الطلب -->
 <div class="overlay" id="overlay">
   <aside class="drawer">
     <div class="row"><h3>سلة المشتريات</h3><button class="close" id="closeCart" aria-label="إغلاق">✕</button></div>
@@ -95,7 +109,9 @@
   </aside>
 </div>
 
+<!-- نافذة تفاصيل الساعة والتقييمات؛ محتواها يضاف من JavaScript -->
 <dialog id="details"></dialog>
+<!-- تحميل وظائف الموقع بعد تجهيز عناصر الصفحة -->
 <script src="main.js" defer></script>
 </body>
 </html>
