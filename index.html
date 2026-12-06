@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIMEORA | ساعات</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#home" class="logo">TIMEORA</a>
+    <nav><a href="#home">الرئيسية</a><a href="#shop">الساعات</a><a href="#about">مميزاتنا</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل معنا</a></nav>
+    <div class="actions"><button class="ghost" id="lang">English</button><button class="ghost" id="theme"></button><button class="btn" id="openCart">السلة (<span id="count">0</span>)</button></div>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <h1>وقتك له <span>قيمة</span><br>البسه بشياكة</h1>
+        <p>ساعات TIMEORA بتصميمات أنيقة تناسب الشغل والخروج والرياضة.</p>
+        <a href="#shop" class="btn">تسوق دلوقتي</a>
+      </div>
+      <img id="heroImg" alt="ساعة على قماش أسود">
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap"><h2>الأقسام</h2><div class="cats" id="cats"></div></div>
+  </section>
+
+  <section id="shop">
+    <div class="wrap">
+      <h2>تشكيلة الساعات</h2>
+      <div class="filters">
+        <button class="active" data-cat="all">الكل</button>
+        <button data-cat="men">رجالي</button>
+        <button data-cat="women">حريمي</button>
+        <button data-cat="sport">رياضي</button>
+        <button data-cat="fav">المفضلة ♥</button>
+      </div>
+      <div class="tools">
+        <input id="search" type="search" placeholder="دور على ساعة..." aria-label="بحث">
+        <select id="sort" aria-label="ترتيب"><option value="">الترتيب الافتراضي</option><option value="low">السعر: من الأقل</option><option value="high">السعر: من الأعلى</option></select>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap features">
+      <div><h3>تصميم أنيق</h3><p>موديلات متنوعة تليق على كل ستايل.</p></div>
+      <div><h3>طلب سهل</h3><p>اختار ساعتك وابعت الطلب على واتساب.</p></div>
+      <div><h3>خدمة عملاء</h3><p>ابعتلنا أي سؤال وإحنا معاك.</p></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>أسئلة شائعة</h2>
+      <details><summary>إزاي أطلب؟</summary><p>ضيف الساعة للسلة، اكتب بياناتك، وابعت الطلب على واتساب.</p></details>
+      <details><summary>الشحن بياخد قد إيه وبكام؟</summary><p>بنأكدلك مدة الشحن وتكلفته على واتساب حسب محافظتك.</p></details>
+      <details><summary>ينفع أستبدل الساعة؟</summary><p>ابعتلنا قبل الطلب وهنوضحلك سياسة الاستبدال.</p></details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>تواصل معنا</h2>
+      <form id="contactForm">
+        <input id="name" placeholder="اسمك" required>
+        <textarea id="msg" rows="4" placeholder="رسالتك" required></textarea>
+        <button class="btn">إرسال على واتساب</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> TIMEORA — كل الحقوق محفوظة</footer>
+
+<div class="overlay" id="overlay">
+  <aside class="drawer">
+    <div class="row"><h3>سلة المشتريات</h3><button class="close" id="closeCart" aria-label="إغلاق">✕</button></div>
+    <div id="items"></div>
+    <p class="total">الإجمالي: <span id="total">0</span> ج.م</p>
+    <input id="cName" placeholder="الاسم">
+    <input id="cPhone" type="tel" placeholder="رقم الموبايل">
+    <input id="cAddr" placeholder="العنوان">
+    <button class="btn" id="checkout">إتمام الطلب على واتساب</button>
+  </aside>
+</div>
+
+<dialog id="details"></dialog>
+<script src="main.js" defer></script>
+</body>
+</html>
